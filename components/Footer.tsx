@@ -3,7 +3,7 @@ import { contact, navLinks } from "@/lib/data";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="border-t border-white/10 bg-zinc-950 px-4 py-14 text-zinc-400">
+    <footer id="contact" className="border-t border-white/10 bg-zinc-950 px-4 pt-14 pb-24 text-zinc-400">
       <div className="mx-auto grid max-w-6xl gap-8 sm:grid-cols-3">
         <div>
           <p className="text-lg font-extrabold tracking-widest text-amber-400">{contact.name}</p>
