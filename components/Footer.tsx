@@ -29,7 +29,7 @@ export default function Footer() {
           ))}
         </ul>
       </div>
-      <p className="mx-auto mt-10 max-w-6xl text-xs text-zinc-600">
+      <p className="mx-auto mt-10 max-w-6xl text-xs text-zinc-300">
         © {contact.year} {contact.name}. All rights reserved.
       </p>
     </footer>
