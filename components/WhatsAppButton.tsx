@@ -1,8 +1,14 @@
+import { contact } from "@/lib/data";
+
 export default function WhatsAppButton() {
+  // wa.me expects digits only: no "+", spaces or dashes.
+  const whatsappNumber = contact.phone.replace(/\D/g, "");
+
   return (
-    // TODO: replace "#" with the real WhatsApp link, e.g. https://wa.me/33XXXXXXXXX
     <a
-      href="#"
+      href={`https://wa.me/${whatsappNumber}`}
+      target="_blank"
+      rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"
       className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-green-500 px-5 py-3 font-bold text-white shadow-lg shadow-black/40 transition hover:bg-green-400"
     >
