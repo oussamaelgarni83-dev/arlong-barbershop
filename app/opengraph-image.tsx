@@ -25,15 +25,22 @@ export default function Image() {
           justifyContent: "center",
           background,
           border: `12px solid ${amber}`,
+          padding: 80,
+          boxSizing: "border-box",
         }}
       >
         <div
           style={{
             display: "flex",
-            fontSize: 96,
+            justifyContent: "center",
+            textAlign: "center",
+            whiteSpace: "nowrap",
+            fontSize: 80,
             fontWeight: 900,
             color: amber,
             letterSpacing: 8,
+            // Balance the trailing letter-spacing so the text is optically centred
+            paddingLeft: 8,
           }}
         >
           ARLONG BARBERSHOP
@@ -54,6 +61,7 @@ export default function Image() {
             fontWeight: 600,
             color: amber,
             letterSpacing: 16,
+            paddingLeft: 16,
             textTransform: "uppercase",
           }}
         >
