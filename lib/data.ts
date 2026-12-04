@@ -41,10 +41,10 @@ export const prices = [
 
 // Colored placeholders instead of real photos.
 export const galleryTiles = [
-  { label: "Skin Fade", color: "bg-amber-500" },
-  { label: "Beard Shape-Up", color: "bg-sky-700" },
-  { label: "Classic Cut", color: "bg-zinc-700" },
-  { label: "Line-Up", color: "bg-rose-700" },
-  { label: "Kids Cut", color: "bg-emerald-700" },
-  { label: "The Shop", color: "bg-indigo-700" },
+  { label: "Skin Fade", description: "Zero-to-top clean fade", color: "bg-amber-500" },
+  { label: "Beard Shape-Up", description: "Sharp cheek lines", color: "bg-sky-700" },
+  { label: "Classic Cut", description: "Tailored scissor cut", color: "bg-zinc-700" },
+  { label: "Line-Up", description: "Razor-sharp hairline", color: "bg-rose-700" },
+  { label: "Kids Cut", description: "Clean, gentle trim", color: "bg-emerald-700" },
+  { label: "The Shop", description: "Fresh, welcoming chairs", color: "bg-indigo-700" },
 ];
