@@ -13,9 +13,10 @@ export default function Gallery() {
               key={tile.label}
               className={`${tile.color} flex aspect-square items-end rounded-2xl p-4`}
             >
-              <span className="rounded-full bg-black/40 px-3 py-1 text-sm font-semibold text-white">
-                {tile.label}
-              </span>
+              <div className="rounded-xl bg-black/40 px-3 py-2">
+                <p className="text-sm font-semibold text-white">{tile.label}</p>
+                <p className="mt-0.5 text-xs text-zinc-200">{tile.description}</p>
+              </div>
             </div>
           ))}
         </div>
